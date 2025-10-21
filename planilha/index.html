@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Planilha</title>
+</head>
+<body class="bg-gray-50 p-6">
+    <header class="text-3xl text-center mb-8">
+        <h1>Planilha Cadastro de Clientes e Fornecedores</h1>
+    </header>
+
+    <div class="flex flex-col md:flex-row items-start justify-center gap-10">
+        <!-- Vídeo -->
+        <iframe 
+            width="410" 
+            height="305" 
+            src="https://www.youtube.com/embed/udbNcTBN0nc?si=uhc4q_ECmTlp_2Gc"
+            title="YouTube video player" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen
+            class="rounded shadow-lg"
+        ></iframe>
+
+        <!-- Formulário -->
+        <form action="#" class="flex flex-col gap-4 w-80 bg-white p-6 rounded shadow-lg">
+            <h2 class="text-2xl text-center mb-2">Receba a Planilha por email</h2>
+            <p class="text-center mb-4">Preencha seus dados</p>
+
+            <label for="nome" class="font-semibold">Nome:</label>
+            <input 
+                type="text" 
+                name="nome" 
+                id="nome" 
+                placeholder="Digite seu nome" 
+                class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <label for="email" class="font-semibold">Email:</label>
+            <input 
+                type="email" 
+                name="email" 
+                id="email" 
+                placeholder="Digite seu email" 
+                class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <label for="empresa" class="font-semibold">Você possui uma empresa?</label>
+            <input 
+                type="text" 
+                name="empresa" 
+                id="empresa" 
+                placeholder="Digite sua resposta" 
+                class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <label for="setor" class="font-semibold">Qual o setor da sua empresa?</label>
+            <input 
+                type="text" 
+                name="setor" 
+                id="setor" 
+                placeholder="Digite seu setor" 
+                class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <label for="pessoas" class="font-semibold">Quantas pessoas trabalham na sua empresa?</label>
+            <input 
+                type="number" 
+                name="pessoas" 
+                id="pessoas" 
+                placeholder="Digite sua resposta" 
+                class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+
+            <button 
+                type="submit" 
+                class="bg-blue-500 text-white rounded p-2 mt-2 hover:bg-blue-600"
+            >
+                Enviar
+            </button>
+        </form>
+    </div>
+</body>
+</html>
